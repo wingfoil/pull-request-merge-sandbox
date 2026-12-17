@@ -9,11 +9,12 @@ status: draft
 
 ## Context
 
-<!-- Why this task exists, and the element it comes from. -->
+The map's rivers layer has no note on its sources (a fictional example: the live run of
+`governance/pull-request-merge`).
 
 ## Acceptance
 
-<!-- Verifiable criteria: the command or the check, and the expected result. -->
+`notes/rivers.md` exists and names the layer's sources.
 
 ## Design
 
