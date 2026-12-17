@@ -1,0 +1,4 @@
+# The gate's own files (governance/pull-request-merge, install step 6): a pull request runs its own
+# copy of the gate, so a change to them needs a code owner's review.
+/scripts/pull-request-gate.mjs @wingfoil/wf-devs
+/.github/workflows/ @wingfoil/wf-devs
