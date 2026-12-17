@@ -4,7 +4,7 @@ format: 1
 title: "A note on the coastline layer"
 reported_by: []        # optional — list of the feedback ids or feedback note paths this element answers, as provenance only; restate each in this element, never copy it
 id: task-001-a-note-on-the-coastline-layer
-status: approved
+status: done
 ---
 
 ## Context
